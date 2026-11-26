@@ -1,0 +1,21 @@
+{
+  "name": "KruPass 1st - ตารางติวครูผู้ช่วยสู่ที่ 1",
+  "short_name": "KruPass 1st",
+  "description": "ตารางแผนการอ่านและเช็กลิสต์ติวสอบครูผู้ช่วย ปลุกพลังใจสู่ที่ 1 ทุกสนามสอบ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F0F4F8",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
